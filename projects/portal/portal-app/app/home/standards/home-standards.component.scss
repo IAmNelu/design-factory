@@ -1,0 +1,12 @@
+.df-demo-home-standard {
+  @media (width >= 768px) {
+    flex: 0 1 13.8125rem;
+    min-width: 0;
+  }
+}
+
+.df-demo-home-standard-illustration {
+  width: 6.875rem;
+  height: 6.875rem;
+  background-color: var(--df-color-primary-subtle-background);
+}
